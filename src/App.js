@@ -1,23 +1,33 @@
-import logo from './logo.svg';
-import './App.css';
+
+import "./App.css";
+
+import Header from "./components/Header";
+import StudentCard from "./components/StudentCard";
+import Counter from "./components/Counter";
+import Footer from "./components/Footer";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="container">
+      <Header />
+
+      <h2>Student Information</h2>
+
+      <StudentCard
+        name="Gayathri"
+        course="Computer Science"
+        year="4th Year"
+      />
+
+      <StudentCard
+        name="Rahul"
+        course="Artificial Intelligence"
+        year="3rd Year"
+      />
+
+      <Counter />
+
+      <Footer />
     </div>
   );
 }
